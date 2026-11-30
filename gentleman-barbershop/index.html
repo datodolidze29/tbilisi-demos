@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ka" data-title-ka="Gentleman Barbershop — ბარბერშოპი თბილისში" data-title-en="Gentleman Barbershop — Barbershop in Tbilisi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gentleman Barbershop — ბარბერშოპი თბილისში</title>
+<meta name="description" content="Gentleman Barbershop: მამაკაცის თმის შეჭრა, წვერის მოდელირება და გაპარსვა. ბიძინა კვერნაძის ქ. 13, თბილისი.">
+<meta name="theme-color" content="#0d0c0a">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Gentleman Barbershop — ბარბერშოპი თბილისში"><meta property="og:description" content="Gentleman Barbershop: მამაკაცის თმის შეჭრა, წვერის მოდელირება და გაპარსვა. ბიძინა კვერნაძის ქ. 13, თბილისი."><meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Noto+Serif+Georgian:wght@500;700;900&family=Noto+Sans+Georgian:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>:root{--display:'Playfair Display','Noto Serif Georgian',serif;--body:'Inter','Noto Sans Georgian',system-ui,sans-serif;--bg:#0d0c0a;--ink:#efe7d8;--accent:#c9a35b;--accent2:#d9b673;--onaccent:#14110b;--accentglow:rgba(201,163,91,.35);--line:rgba(201,163,91,.22);--card:#16140f;--chip:rgba(201,163,91,.14);--chipink:#e3c588;--navbg:rgba(13,12,10,.82);--navink:#efe7d8;--heroink:#f6efe2;--heroimg:url(img/hero.webp);--herooverlay:linear-gradient(180deg,rgba(8,7,5,.55) 0%,rgba(8,7,5,.35) 40%,rgba(13,12,10,1) 100%),radial-gradient(ellipse at 20% 50%,rgba(0,0,0,.55),transparent 70%);--badgebg:rgba(0,0,0,.45);--badgeline:rgba(201,163,91,.5);--star:#e0b660;--radius:4px;--cardr:6px;--hovershadow:0 20px 50px rgba(0,0,0,.6),0 0 0 1px rgba(201,163,91,.4);--marqbg:#14120d;--marqink:#c9a35b;--mapfilter:grayscale(1) invert(.92) contrast(.9);--h1w:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+html[lang=ka] .en, html[lang=en] .ka{display:none!important}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+svg{width:1em;height:1em;fill:currentColor;flex:none}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:18px 0}
+.nav.scrolled{background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 30px rgba(0,0,0,.08);padding:10px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:var(--display);font-size:1.35rem;font-weight:700;letter-spacing:.02em;color:var(--navink)}
+.brand small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;opacity:.7;font-weight:500}
+.nav-links{display:flex;gap:26px;font-size:.92rem;color:var(--navink)}
+.nav-links a{opacity:.85;transition:opacity .2s}.nav-links a:hover{opacity:1}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;font-size:.78rem;font-weight:600;color:var(--navink)}
+.lang button{all:unset;cursor:pointer;padding:6px 12px;transition:background .3s,color .3s}
+.lang button.on{background:var(--accent);color:var(--onaccent)}
+@media(max-width:860px){.nav-links{display:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;color:var(--heroink)}
+.hero-bg{position:absolute;inset:0;background:var(--heroimg) center/cover no-repeat;transform:scale(1.12);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:var(--herooverlay)}
+.hero .wrap{position:relative;z-index:2;padding:120px 0 90px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:9px 16px 9px 12px;border-radius:99px;background:var(--badgebg);border:1px solid var(--badgeline);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.9rem;font-weight:600}
+.badge .stars{display:flex;color:var(--star)}.badge .star{width:16px;height:16px}
+.badge b{font-size:1.05rem}
+.hero h1{font-family:var(--display);font-weight:var(--h1w,700);font-size:clamp(2.6rem,8vw,6rem);line-height:1.02;margin:22px 0 18px;letter-spacing:var(--h1ls,-.01em)}
+.hero p.lead{font-size:clamp(1.02rem,2.2vw,1.25rem);max-width:600px;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:var(--radius);font-weight:700;font-size:1rem;transition:transform .25s,box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn svg{width:20px;height:20px}
+.btn-call{background:var(--accent);color:var(--onaccent);box-shadow:0 10px 30px var(--accentglow)}
+.btn-wa{background:#25D366;color:#06301a;box-shadow:0 10px 30px rgba(37,211,102,.3)}
+.btn-ghost{border:1.5px solid currentColor;color:inherit}
+.scroll-cue{position:absolute;left:50%;bottom:26px;z-index:2;width:26px;height:42px;border:2px solid currentColor;border-radius:20px;opacity:.6;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:currentColor;animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.hero .in{opacity:0;transform:translateY(26px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .in:nth-child(2){animation-delay:.15s}.hero .in:nth-child(3){animation-delay:.3s}.hero .in:nth-child(4){animation-delay:.45s}
+@keyframes up{to{opacity:1;transform:none}}
+/* sections */
+section{padding:clamp(70px,11vw,120px) 0}
+.eyebrow{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+h2{font-family:var(--display);font-size:clamp(2rem,5vw,3.3rem);line-height:1.08;margin:12px 0 16px;font-weight:var(--h2w,700)}
+.sub{max-width:620px;opacity:.75}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.vis{opacity:1;transform:none}
+.grid{display:grid;gap:18px;margin-top:44px}
+.services{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.svc{position:relative;padding:26px 24px;border-radius:var(--cardr);background:var(--card);border:1px solid var(--line);transition:transform .35s,box-shadow .35s,border-color .35s;overflow:hidden}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--hovershadow);border-color:var(--accent)}
+.svc .ico{font-size:1.7rem;line-height:1;margin-bottom:14px}
+.svc h3{font-size:1.08rem;margin-bottom:6px;font-family:var(--body);font-weight:700}
+.svc p{font-size:.92rem;opacity:.72}
+.svc .price{display:inline-block;margin-top:14px;font-size:.8rem;font-weight:700;padding:5px 11px;border-radius:99px;background:var(--chip);color:var(--chipink)}
+.note{margin-top:18px;font-size:.82rem;opacity:.6}
+.why{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.why .item{padding:6px 0}
+.why .num{font-family:var(--display);font-size:clamp(2.4rem,5vw,3.4rem);font-weight:700;color:var(--accent);line-height:1}
+.why h3{font-size:1.05rem;margin:10px 0 6px}
+.why p{font-size:.93rem;opacity:.72}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:44px}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.gallery .tall{grid-row:span 2}.gallery .wide{grid-column:span 2}}
+.gallery figure{position:relative;overflow:hidden;border-radius:var(--cardr);min-height:170px;background:var(--card)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.gallery figure:hover img{transform:scale(1.07)}
+.visit{display:grid;gap:22px;margin-top:44px}
+@media(min-width:900px){.visit{grid-template-columns:1fr 1.25fr}}
+.info{padding:30px;border-radius:var(--cardr);background:var(--card);border:1px solid var(--line)}
+.info h3{display:flex;align-items:center;gap:10px;font-size:1.05rem;margin-bottom:12px}
+.info h3 svg{color:var(--accent);width:22px;height:22px}
+.hours{list-style:none;margin-bottom:26px}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.hours li.today{color:var(--accent);font-weight:700}
+.addr{margin-bottom:24px;opacity:.85}
+.map{border-radius:var(--cardr);overflow:hidden;min-height:340px;border:1px solid var(--line);background:var(--card)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;filter:var(--mapfilter,none)}
+.final{text-align:center}
+.final .cta{justify-content:center}
+footer{padding:34px 0 110px;font-size:.82rem;border-top:1px solid var(--line);opacity:.85}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer .credit{opacity:.7}
+@media(min-width:760px){footer{padding-bottom:34px}}
+/* sticky mobile bar */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.bar.show{transform:none}
+.bar .btn{padding:15px 10px;font-size:.95rem}
+@media(min-width:760px){.bar{display:none}}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:18px 0;background:var(--marqbg);color:var(--marqink)}
+.marquee .track{display:inline-flex;gap:48px;animation:mq 30s linear infinite;font-family:var(--display);font-size:1.3rem;letter-spacing:.05em}
+.marquee .track span::after{content:"✦";margin-left:48px;color:var(--accent)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.hero .in{opacity:1;transform:none}}
+.alt{background:linear-gradient(180deg,#0d0c0a,#12100c 50%,#0d0c0a)}
+.hero h1{background:linear-gradient(100deg,#f6efe2 30%,#d9b673 50%,#f6efe2 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .9s cubic-bezier(.2,.7,.2,1) .15s forwards,shine 6s linear 1.2s infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.svc{background:linear-gradient(160deg,#18150f,#100e0a)}
+.svc::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);transform:scaleX(0);transition:transform .5s}
+.svc:hover::before{transform:scaleX(1)}
+.btn-call{background:linear-gradient(135deg,#e3c588,#b8893e)}
+.brand{letter-spacing:.06em}</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a href="#top" class="brand">GENTLEMAN<small>Barbershop · Tbilisi</small></a>
+<nav class="nav-links"><a href="#services"><span class="ka">სერვისები</span><span class="en">Services</span></a><a href="#why"><span class="ka">რატომ ჩვენ</span><span class="en">Why us</span></a><a href="#gallery"><span class="ka">გალერეა</span><span class="en">Gallery</span></a><a href="#visit"><span class="ka">კონტაქტი</span><span class="en">Visit</span></a></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="ka" class="on">ქარ</button><button data-l="en">EN</button></div>
+</div></header>
+
+<section class="hero" id="top"><div class="hero-bg" role="img" aria-label="ბარბერშოპის ინტერიერი (საილუსტრაციო ფოტო)"></div>
+<div class="wrap">
+<a class="badge in" href="https://maps.google.com/?cid=12524752946276187505" target="_blank" rel="noopener"><span class="stars"><svg viewBox="0 0 24 24" class="star"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.4 5.9 20.8l1.4-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24" class="star"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.4 5.9 20.8l1.4-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24" class="star"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.4 5.9 20.8l1.4-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24" class="star"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.4 5.9 20.8l1.4-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24" class="star"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.4 6.7L12 17.4 5.9 20.8l1.4-6.7-5-4.6 6.8-.8z"/></svg></span><b>4.9</b> · <span class="ka">652 შეფასება Google-ზე</span><span class="en">652 Google reviews</span></a>
+<h1 class="in">Gentleman<br>Barbershop</h1>
+<p class="lead in"><span class="ka">კლასიკური ბარბერინგი თანამედროვე სტილით. სუფთა ხაზები, ზუსტი ფორმა და ნამდვილი მამაკაცური ატმოსფერო ვაკე-საბურთალოში.</span><span class="en">Classic barbering with a modern edge. Sharp lines, precise fades and a true gentleman’s atmosphere in Vake-Saburtalo.</span></p>
+<div class="cta in"><a class="btn btn-call " href="tel:+995514400010"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span class="ka">დარეკვა</span><span class="en">Call now</span></a><a class="btn btn-wa " href="https://wa.me/995514400010?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A9%E1%83%90%E1%83%95%E1%83%94%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9D%20Gentleman%20Barbershop-%E1%83%A8%E1%83%98." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.1.9 2.9 1 4 .8a3.4 3.4 0 002.2-1.6 2.8 2.8 0 00.2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a></div>
+</div><div class="scroll-cue"></div></section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Haircut</span><span>Beard</span><span>Shave</span><span>Fade</span><span>Styling</span><span>Gentleman</span><span>Haircut</span><span>Beard</span><span>Shave</span><span>Fade</span><span>Styling</span><span>Gentleman</span></div></div>
+
+<section id="services"><div class="wrap">
+<div class="reveal"><div class="eyebrow"><span class="ka">სერვისები</span><span class="en">Services</span></div><h2><span class="ka">ხელობა, რომელიც ჩანს</span><span class="en">Craft you can see</span></h2><p class="sub"><span class="ka">ყველა ვიზიტი იწყება კონსულტაციით, რომ ზუსტად თქვენთვის შესაფერისი სტილი შევარჩიოთ.</span><span class="en">Every visit starts with a quick consultation so we nail the style that suits you.</span></p></div>
+<div class="grid services"><div class="svc reveal" data-d="0"><div class="ico">✂️</div><h3><span class="ka">მამაკაცის თმის შეჭრა</span><span class="en">Men’s haircut</span></h3><p><span class="ka">კლასიკური, ფეიდი თუ თანამედროვე სტილი, მაკრატლით ან მანქანით.</span><span class="en">Classic, fade or modern cuts with scissors or clippers.</span></p><span class="price"><span class="ka">ფასი დაზუსტდება</span><span class="en">Price on request</span></span></div><div class="svc reveal" data-d="90"><div class="ico">🧔</div><h3><span class="ka">წვერის მოდელირება</span><span class="en">Beard trim & shaping</span></h3><p><span class="ka">წვერის ფორმა, კონტური და მოვლა, რომ ყოველთვის მოწესრიგებული იყოთ.</span><span class="en">Shape, line-up and care to keep your beard sharp.</span></p><span class="price"><span class="ka">ფასი დაზუსტდება</span><span class="en">Price on request</span></span></div><div class="svc reveal" data-d="180"><div class="ico">🪒</div><h3><span class="ka">კლასიკური გაპარსვა</span><span class="en">Classic shave</span></h3><p><span class="ka">გლუვი, კომფორტული გაპარსვა ცხელი პირსახოცით.</span><span class="en">A smooth, comfortable shave with a hot towel.</span></p><span class="price"><span class="ka">ფასი დაზუსტდება</span><span class="en">Price on request</span></span></div><div class="svc reveal" data-d="0"><div class="ico">⭐</div><h3><span class="ka">თმა + წვერი</span><span class="en">Hair + beard combo</span></h3><p><span class="ka">სრული განახლება ერთ ვიზიტში.</span><span class="en">The full refresh in one visit.</span></p><span class="price"><span class="ka">ფასი დაზუსტდება</span><span class="en">Price on request</span></span></div><div class="svc reveal" data-d="90"><div class="ico">👦</div><h3><span class="ka">ბავშვის თმის შეჭრა</span><span class="en">Kids’ haircut</span></h3><p><span class="ka">მოთმინებით და ზრუნვით პატარა ჯენტლმენებისთვის.</span><span class="en">Patient, careful cuts for little gentlemen.</span></p><span class="price"><span class="ka">ფასი დაზუსტდება</span><span class="en">Price on request</span></span></div><div class="svc reveal" data-d="180"><div class="ico">💧</div><h3><span class="ka">დაბანა და სტაილინგი</span><span class="en">Wash & styling</span></h3><p><span class="ka">თმის დაბანა და სტაილინგი პროფესიონალური საშუალებებით.</span><span class="en">Hair wash and styling with pro products.</span></p><span class="price"><span class="ka">ფასი დაზუსტდება</span><span class="en">Price on request</span></span></div></div>
+<p class="note reveal"><span class="ka">სერვისების სია საილუსტრაციოა. ზუსტი ჩამონათვალი და ფასები დაზუსტდება.</span><span class="en">Service list is illustrative. Exact menu and prices to be confirmed.</span></p>
+</div></section>
+
+<section id="why" class="alt"><div class="wrap">
+<div class="reveal"><div class="eyebrow"><span class="ka">რატომ ჩვენ</span><span class="en">Why us</span></div><h2><span class="ka">ჯენტლმენის არჩევანი</span><span class="en">The gentleman’s choice</span></h2></div>
+<div class="grid why"><div class="item reveal" data-d="0"><div class="num" data-to="4.9" data-suf="★">4.9★</div><h3><span class="ka">Google-ის რეიტინგი</span><span class="en">Google rating</span></h3><p><span class="ka">652 კმაყოფილი კლიენტის შეფასება.</span><span class="en">Rated by 652 happy clients.</span></p></div><div class="item reveal" data-d="100"><div class="num" data-to="7" data-suf="/7">7/7</div><h3><span class="ka">ყოველდღე ღიაა</span><span class="en">Open every day</span></h3><p><span class="ka">11:00-დან 20:00-მდე, შაბათ-კვირასაც.</span><span class="en">11:00 to 20:00, weekends included.</span></p></div><div class="item reveal" data-d="200"><div class="num">✂</div><h3><span class="ka">გამოცდილი ბარბერები</span><span class="en">Skilled barbers</span></h3><p><span class="ka">ოსტატები, რომლებიც დეტალს გრძნობენ.</span><span class="en">Masters with an eye for detail.</span></p></div><div class="item reveal" data-d="300"><div class="num">ქარ·EN·RU</div><h3><span class="ka">სამ ენაზე</span><span class="en">Three languages</span></h3><p><span class="ka">გემსახურებით ქართულად, ინგლისურად და რუსულად.</span><span class="en">We speak Georgian, English and Russian.</span></p></div></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="reveal"><div class="eyebrow"><span class="ka">გალერეა</span><span class="en">Gallery</span></div><h2><span class="ka">ატმოსფერო</span><span class="en">The atmosphere</span></h2><p class="sub"><span class="ka">საილუსტრაციო ფოტოები (Unsplash). საბოლოო ვერსიაში აქ თქვენი ფოტოები განთავსდება.</span><span class="en">Illustrative photos (Unsplash). The final version will feature your own photos.</span></p></div>
+<div class="gallery"><figure class="reveal tall" data-d="0"><img src="img/g1.webp" alt="ბარბერი მუშაობს" loading="lazy"></figure><figure class="reveal " data-d="80"><img src="img/g2.webp" alt="ბარბერის სავარძელი" loading="lazy"></figure><figure class="reveal wide" data-d="160"><img src="img/g3.webp" alt="თმის შეჭრა" loading="lazy"></figure><figure class="reveal " data-d="240"><img src="img/g4.webp" alt="ფეიდი" loading="lazy"></figure><figure class="reveal tall" data-d="0"><img src="img/g5.webp" alt="წვერის მოვლა" loading="lazy"></figure><figure class="reveal " data-d="80"><img src="img/g6.webp" alt="კლიენტი სავარძელში" loading="lazy"></figure><figure class="reveal wide" data-d="160"><img src="img/g7.webp" alt="ბარბერის ხელსაწყოები" loading="lazy"></figure><figure class="reveal " data-d="240"><img src="img/g8.webp" alt="სტაილინგი" loading="lazy"></figure></div>
+</div></section>
+
+<section id="visit" class="alt"><div class="wrap">
+<div class="reveal"><div class="eyebrow"><span class="ka">გვეწვიეთ</span><span class="en">Visit us</span></div><h2><span class="ka">გელოდებით სავარძელში</span><span class="en">Your chair is waiting</span></h2></div>
+<div class="visit">
+<div class="info reveal">
+<h3><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 10.6l3.5 2.1-.8 1.3L11 13V7h2z"/></svg><span class="ka">სამუშაო საათები</span><span class="en">Opening hours</span></h3><ul class="hours"><li data-days="0,1,2,3,4,5,6"><span><span class="ka">ორშაბათი – კვირა</span><span class="en">Monday – Sunday</span></span><span>11:00 – 20:00</span></li></ul>
+<h3><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg><span class="ka">მისამართი</span><span class="en">Address</span></h3><p class="addr"><span class="ka">ბიძინა კვერნაძის ქ. 13, ვაკე-საბურთალო, თბილისი</span><span class="en">13 Bidzina Kvernadze St, Vake-Saburtalo, Tbilisi</span></p>
+<h3><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span class="ka">ტელეფონი</span><span class="en">Phone</span></h3><p class="addr"><a href="tel:+995514400010">+995 514 40 00 10</a></p>
+<div class="cta" style="margin-top:6px"><a class="btn btn-call " href="tel:+995514400010"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span class="ka">დარეკვა</span><span class="en">Call now</span></a><a class="btn btn-wa " href="https://wa.me/995514400010?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A9%E1%83%90%E1%83%95%E1%83%94%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9D%20Gentleman%20Barbershop-%E1%83%A8%E1%83%98." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.1.9 2.9 1 4 .8a3.4 3.4 0 002.2-1.6 2.8 2.8 0 00.2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a></div>
+</div>
+<div class="map reveal" data-d="120"><iframe title="Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Gentleman+Barbershop+Tbilisi,+13+Bidzina+Kvernadze+St,+Tbilisi&z=16&output=embed"></iframe></div>
+</div>
+</div></section>
+
+<section class="final"><div class="wrap reveal">
+<h2><span class="ka">მზად ხართ ახალი იმიჯისთვის?</span><span class="en">Ready for a fresh look?</span></h2>
+<p class="sub" style="margin:0 auto"><span class="ka">დარეკეთ ან მოგვწერეთ WhatsApp-ზე და დაჯავშნეთ დრო.</span><span class="en">Call or WhatsApp us to book your time.</span></p>
+<div class="cta"><a class="btn btn-call " href="tel:+995514400010"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span class="ka">დარეკვა</span><span class="en">Call now</span></a><a class="btn btn-wa " href="https://wa.me/995514400010?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A9%E1%83%90%E1%83%95%E1%83%94%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9D%20Gentleman%20Barbershop-%E1%83%A8%E1%83%98." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.1.9 2.9 1 4 .8a3.4 3.4 0 002.2-1.6 2.8 2.8 0 00.2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a></div>
+</div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Gentleman Barbershop Tbilisi · <a href="https://maps.google.com/?cid=12524752946276187505" target="_blank" rel="noopener">Google Maps</a> · <a href="https://www.facebook.com/gentlemantbilisi" target="_blank" rel="noopener">Facebook</a></span>
+<span class="credit"><span class="ka">ფოტოები: Unsplash (საილუსტრაციო)</span><span class="en">Photos: Unsplash (illustrative)</span> · Demo by David Dolidze</span>
+</div></footer>
+
+<div class="bar"><a class="btn btn-call " href="tel:+995514400010"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span class="ka">დარეკვა</span><span class="en">Call now</span></a><a class="btn btn-wa " href="https://wa.me/995514400010?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A9%E1%83%90%E1%83%95%E1%83%94%E1%83%AC%E1%83%94%E1%83%A0%E1%83%9D%20Gentleman%20Barbershop-%E1%83%A8%E1%83%98." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.1.9 2.9 1 4 .8a3.4 3.4 0 002.2-1.6 2.8 2.8 0 00.2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a></div>
+<script>
+(function(){
+var root=document.documentElement,btns=document.querySelectorAll('.lang button');
+function setLang(l){root.lang=l;btns.forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});try{localStorage.setItem('lang',l)}catch(e){}document.title=root.dataset['title'+(l==='ka'?'Ka':'En')]}
+btns.forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+var s='ka';try{s=localStorage.getItem('lang')||'ka'}catch(e){}setLang(s);
+var nav=document.querySelector('.nav'),bar=document.querySelector('.bar');
+function onS(){var y=window.scrollY;nav.classList.toggle('scrolled',y>40);bar&&bar.classList.toggle('show',y>window.innerHeight*.6)}
+window.addEventListener('scroll',onS,{passive:true});onS();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(el.dataset.d||0)+'ms';io.observe(el)});
+// counters
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=parseFloat(el.dataset.to),dec=(el.dataset.to.split('.')[1]||'').length,st=null;
+function f(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,',')+(el.dataset.suf||'');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f);co.unobserve(el)})},{threshold:.5});
+document.querySelectorAll('[data-to]').forEach(function(el){co.observe(el)});
+// today in hours (Tbilisi time)
+var d=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tbilisi'})).getDay();
+document.querySelectorAll('.hours li').forEach(function(li){if((li.dataset.days||'').split(',').indexOf(String(d))>-1)li.classList.add('today')});
+})();
+</script>
+</body></html>
